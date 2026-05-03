@@ -1,0 +1,42 @@
+body {
+  background: linear-gradient(135deg, #eef2f7, #dbeafe);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+  font-weight: 800;
+}
+
+.card {
+  border: none;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.btn-primary {
+  background: #2563eb;
+  border: none;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background: #1d4ed8;
+}
+
+input.form-control {
+  border-radius: 10px;
+  padding: 12px;
+}
+
+ul {
+  padding-left: 0;
+}
+
+li {
+  list-style: none;
+  background: white;
+  margin-bottom: 12px;
+  padding: 14px;
+  border-radius: 12px;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.06);
+}
